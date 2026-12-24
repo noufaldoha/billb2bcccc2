@@ -1,0 +1,5 @@
+body{background:#f3f5f7}nav{background:#5b1130}nav button{color:#fff;border:0;background:0;padding:8px 14px;text-align:left}nav button.on{background:#fff;color:#5b1130;border-radius:4px}
+@media(min-width:768px){nav{width:210px;min-height:100vh;flex-direction:column}}
+.box{background:#fff;border:1px solid #dde;border-radius:6px;padding:16px;margin-bottom:16px}
+#print{display:none}
+@media print{@page{size:A4;margin:14mm}body{background:#fff}#app{display:none!important}#print{display:block}}
